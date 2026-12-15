@@ -32,6 +32,7 @@
 ## お問い合わせ
 
 運営者：Yoshiharu Mitsui
+
 メール：shodaicounter.support@gmail.com
 
 ## 改定について

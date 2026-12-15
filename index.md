@@ -22,7 +22,9 @@ iPhoneの中の記録も消えます。残したい場合は、先に書き出�
 ## お問い合わせ
 
 運営者：Yoshiharu Mitsui
+
 メール：shodaicounter.support@gmail.com
+
 返信までお時間をいただく場合があります。
 
 [プライバシーポリシー](privacy.html)
